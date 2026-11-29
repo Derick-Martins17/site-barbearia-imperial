@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Barbearia Imperial · Cortes e barba com precisão</title>
+  <meta name="description" content="Barbearia Imperial: cortes clássicos e modernos, barba, pigmentação e agendamento online.">
+  <meta name="theme-color" content="#0b0b0c">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topo" id="topo">
+  <a class="marca" href="#inicio" aria-label="Barbearia Imperial, início">BARBEARIA <span>IMPERIAL</span></a>
+  <button class="menu-btn" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">
+    <span></span><span></span><span></span>
+  </button>
+  <nav class="menu" id="menu" aria-label="Principal">
+    <a href="#sobre">Sobre</a>
+    <a href="#servicos">Serviços</a>
+    <a href="#cortes">Cortes</a>
+    <a href="#galeria">Galeria</a>
+    <a href="#equipe">Equipe</a>
+    <a href="#depoimentos">Avaliações</a>
+    <a href="#faq">Dúvidas</a>
+    <a href="#contato">Contato</a>
+    <a class="menu-cta" href="#agendar">Agendar</a>
+  </nav>
+</header>
+
+<main>
+
+<!-- 1. INÍCIO -->
+<section class="hero" id="inicio">
+  <div class="hero-foto" style="background-image:url('out/web/hero-barbearia.jpg')" role="img" aria-label="Cadeira de barbeiro de couro preto com detalhes dourados"></div>
+  <div class="hero-sombra"></div>
+  <div class="hero-texto">
+    <p class="kicker reveal">Barbearia masculina</p>
+    <h1 class="reveal">BARBEARIA <span>IMPERIAL</span></h1>
+    <p class="frase reveal">Cada corte, um acabamento de honra.</p>
+    <div class="acoes reveal">
+      <a class="btn btn-ouro" href="#agendar">Agende seu horário</a>
+      <a class="btn btn-linha" href="#servicos">Ver serviços e preços</a>
+    </div>
+  </div>
+  <a class="seta-baixo" href="#sobre" aria-label="Rolar para a seção Sobre">↓</a>
+</section>
+
+<!-- 2. SOBRE -->
+<section class="secao" id="sobre">
+  <div class="cabeca">
+    <p class="kicker">Nossa história</p>
+    <h2>Tradição de barbearia, <span>cuidado de hoje</span></h2>
+  </div>
+  <div class="duas-colunas">
+    <div>
+      <p>A Barbearia Imperial nasceu para devolver ao homem o prazer de cuidar do próprio visual. Aqui, o corte começa com uma conversa: entendemos seu rosto, seu cabelo e sua rotina antes de pegar na tesoura.</p>
+      <p>Trabalhamos com técnica clássica (navalha, toalha quente e acabamento à mão) e com os cortes que estão em alta. O resultado é um visual que combina com você, não com uma foto qualquer.</p>
+      <p class="nota">Substitua este texto pela história real da barbearia: ano de abertura, quem fundou e o que a diferencia.</p>
+    </div>
+    <ul class="diferenciais">
+      <li><strong>Consulta antes do corte</strong><span>Você diz o que quer e recebe a recomendação honesta do barbeiro.</span></li>
+      <li><strong>Hora marcada</strong><span>Agendamento online para você não esperar na fila.</span></li>
+      <li><strong>Navalha e toalha quente</strong><span>Acabamento tradicional em todo serviço de barba.</span></li>
+      <li><strong>Ambiente reservado</strong><span>Cadeiras individuais, sem pressa e com café ou água.</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- 3. SERVIÇOS E PREÇOS -->
+<section class="secao secao-escura" id="servicos">
+  <div class="cabeca">
+    <p class="kicker">Serviços e preços</p>
+    <h2>Escolha seu <span>tratamento</span></h2>
+    <p class="apoio">Valores e tempos abaixo são de exemplo. Edite no arquivo <code>app.js</code> (lista SERVICOS) ou troque direto aqui.</p>
+  </div>
+  <div class="grade-servicos" id="lista-servicos"></div>
+  <p class="aviso-exemplo">Todos os preços e durações são exemplo, a serem trocados pelos valores reais.</p>
+</section>
+
+<!-- 4. GALERIA DE CORTES -->
+<section class="secao" id="cortes">
+  <div class="cabeca">
+    <p class="kicker">Galeria de cortes</p>
+    <h2>20 estilos, <span>um para você</span></h2>
+    <p class="apoio">Filtre por categoria. Troque cada espaço pela foto real do corte.</p>
+  </div>
+  <div class="filtros" role="group" aria-label="Filtrar cortes por categoria" id="filtros-cortes">
+    <button class="chip ativo" data-cat="todos" aria-pressed="true">Todos</button>
+    <button class="chip" data-cat="classico" aria-pressed="false">Clássico</button>
+    <button class="chip" data-cat="moderno" aria-pressed="false">Moderno</button>
+    <button class="chip" data-cat="barba" aria-pressed="false">Barba</button>
+    <button class="chip" data-cat="infantil" aria-pressed="false">Infantil</button>
+  </div>
+  <div class="grade-cortes" id="lista-cortes"></div>
+</section>
+
+<!-- 5. GALERIA DA BARBEARIA -->
+<section class="secao secao-escura" id="galeria">
+  <div class="cabeca">
+    <p class="kicker">Nosso espaço</p>
+    <h2>Ambiente, equipe e <span>trabalho</span></h2>
+    <p class="apoio">Toque em uma foto para ampliar.</p>
+  </div>
+  <div class="grade-galeria" id="lista-galeria"></div>
+</section>
+
+<!-- 6. EQUIPE -->
+<section class="secao" id="equipe">
+  <div class="cabeca">
+    <p class="kicker">Equipe</p>
+    <h2>Quem cuida do <span>seu visual</span></h2>
+    <p class="apoio">Escolha um barbeiro e agende direto com ele.</p>
+  </div>
+  <div class="grade-equipe" id="lista-equipe"></div>
+</section>
+
+<!-- 7. AGENDAMENTO -->
+<section class="secao secao-escura" id="agendar">
+  <div class="cabeca">
+    <p class="kicker">Agendamento online</p>
+    <h2>Marque seu <span>horário</span></h2>
+    <p class="apoio">Escolha o serviço, o barbeiro, a data e o horário. Confirmamos pelo WhatsApp.</p>
+  </div>
+  <div class="agenda">
+    <form class="form-agenda" id="form-agenda" data-basan-form="agendamento" method="post" action="/_api/f/agendamento">
+      <label>Serviço
+        <select name="servico" id="campo-servico" required></select>
+      </label>
+      <label>Barbeiro
+        <select name="barbeiro" id="campo-barbeiro" required></select>
+      </label>
+      <label>Data
+        <input name="data" id="campo-data" type="date" required>
+      </label>
+      <label>Horário
+        <select name="horario" id="campo-horario" required></select>
+      </label>
+      <label>Seu nome
+        <input name="nome" type="text" required maxlength="80" autocomplete="name" placeholder="Como devemos te chamar">
+      </label>
+      <label>WhatsApp com DDD
+        <input name="whatsapp" type="tel" inputmode="tel" required autocomplete="tel" placeholder="(00) 00000-0000">
+      </label>
+      <p class="erro" id="erro-agenda" role="alert" hidden></p>
+      <button class="btn btn-ouro btn-largo" type="submit" id="btn-agenda">Confirmar agendamento</button>
+    </form>
+
+    <div class="confirmacao" id="confirmacao" hidden aria-live="polite">
+      <p class="kicker">Agendamento recebido</p>
+      <h3>Até breve, <span id="conf-nome"></span>!</h3>
+      <dl>
+        <div><dt>Serviço</dt><dd id="conf-servico"></dd></div>
+        <div><dt>Barbeiro</dt><dd id="conf-barbeiro"></dd></div>
+        <div><dt>Data e horário</dt><dd id="conf-quando"></dd></div>
+      </dl>
+      <p class="erro" id="conf-aviso" hidden></p>
+      <p class="apoio">Mensagem de confirmação (copie ou envie pelo WhatsApp):</p>
+      <blockquote id="conf-msg"></blockquote>
+      <div class="acoes">
+        <a class="btn btn-ouro" id="conf-wa" href="#" target="_blank" rel="noopener">Enviar pelo WhatsApp</a>
+        <button class="btn btn-linha" type="button" id="conf-copiar">Copiar mensagem</button>
+      </div>
+      <button class="link-simples" type="button" id="conf-novo">Fazer outro agendamento</button>
+    </div>
+  </div>
+</section>
+
+<!-- 8. DEPOIMENTOS -->
+<section class="secao" id="depoimentos">
+  <div class="cabeca">
+    <p class="kicker">Avaliações</p>
+    <h2>O que dizem <span>nossos clientes</span></h2>
+    <p class="apoio">Espaço reservado para avaliações reais. Não publicamos depoimentos sem fonte.</p>
+  </div>
+  <div class="grade-depoimentos">
+    <article class="depoimento"><p>"Escreva aqui o depoimento real de um cliente, com as palavras dele."</p><footer>Nome do cliente · preencher</footer></article>
+    <article class="depoimento"><p>"Segundo depoimento real, sobre o atendimento ou o corte."</p><footer>Nome do cliente · preencher</footer></article>
+    <article class="depoimento"><p>"Terceiro depoimento real. Pode vir do Google ou de comentários no Instagram."</p><footer>Nome do cliente · preencher</footer></article>
+  </div>
+</section>
+
+<!-- 9. FAQ -->
+<section class="secao secao-escura" id="faq">
+  <div class="cabeca">
+    <p class="kicker">Perguntas frequentes</p>
+    <h2>Tire suas <span>dúvidas</span></h2>
+  </div>
+  <div class="faq">
+    <details open>
+      <summary>Quais são as formas de pagamento?</summary>
+      <p>Aceitamos dinheiro, Pix, cartão de débito e crédito. Edite esta resposta com as formas reais da barbearia.</p>
+    </details>
+    <details>
+      <summary>Preciso agendar com antecedência?</summary>
+      <p>Recomendamos agendar para garantir o horário. Você pode marcar pelo site ou chamar no WhatsApp.</p>
+    </details>
+    <details>
+      <summary>Como funciona o cancelamento?</summary>
+      <p>Avise com antecedência pelo WhatsApp para liberar o horário para outro cliente. Exemplo: até 2 horas antes. Troque pela regra real.</p>
+    </details>
+    <details>
+      <summary>E se eu me atrasar?</summary>
+      <p>Tolerância de 10 minutos (exemplo). Depois disso, o serviço pode ser encurtado para não atrasar os próximos clientes.</p>
+    </details>
+  </div>
+</section>
+
+<!-- 10. LOCALIZAÇÃO E CONTATO -->
+<section class="secao" id="contato">
+  <div class="cabeca">
+    <p class="kicker">Localização e contato</p>
+    <h2>Venha até a <span>Imperial</span></h2>
+  </div>
+  <div class="duas-colunas contato">
+    <ul class="info">
+      <li><strong>Endereço</strong><span>Rua, número, bairro, cidade · preencher</span></li>
+      <li><strong>Horário</strong><span>Seg a Sáb, 09h às 19h · exemplo, trocar pelo real</span></li>
+      <li><strong>Telefone</strong><span>(00) 0000-0000 · número de exemplo</span></li>
+      <li><strong>WhatsApp</strong><span>(00) 00000-0000 · número de exemplo</span></li>
+      <li><strong>Instagram</strong><span><a href="https://instagram.com/" target="_blank" rel="noopener">@seuinstagram · preencher</a></span></li>
+    </ul>
+    <div class="info-acao">
+      <a class="btn btn-ouro" href="https://wa.me/5500000000000" target="_blank" rel="noopener">Chamar no WhatsApp</a>
+    </div>
+    <div class="mapa">
+      <p>Mapa: cole aqui o link de incorporação do Google Maps com o endereço real.</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="rodape">
+  <div class="rodape-coluna">
+    <p class="marca">BARBEARIA <span>IMPERIAL</span></p>
+    <p>Cortes, barba e cuidado masculino.</p>
+  </div>
+  <div class="rodape-coluna">
+    <p><strong>Horários</strong></p>
+    <p>Seg a Sáb: 09h às 19h · exemplo</p>
+    <p>Domingo: fechado · exemplo</p>
+  </div>
+  <div class="rodape-coluna">
+    <p><strong>Redes</strong></p>
+    <p><a href="https://instagram.com/" target="_blank" rel="noopener">Instagram</a> · <a href="https://wa.me/5500000000000" target="_blank" rel="noopener">WhatsApp</a></p>
+  </div>
+  <p class="direitos">© 2026 Barbearia Imperial. Todos os direitos reservados.</p>
+</footer>
+
+<a class="whats-flutuante" href="https://wa.me/5500000000000?text=Ol%C3%A1%2C%20quero%20agendar%20um%20hor%C3%A1rio" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.6-1.2.1-.1 0-.3 0-.4l-.7-1.7c-.2-.4-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 2.9 2.9 0 0 0-.9 2.2 5 5 0 0 0 1.1 2.6 11.5 11.5 0 0 0 4.4 3.9c1.6.7 2.3.7 3.1.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.2c0-.1-.2-.2-.4-.3z"/></svg>
+</a>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>

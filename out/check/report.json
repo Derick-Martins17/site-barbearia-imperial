@@ -1,0 +1,317 @@
+{
+ "entry": "index.html",
+ "url": "http://127.0.0.1:36315/site/index.html",
+ "viewports": [
+  {
+   "name": "mobile",
+   "width": 390,
+   "height": 844,
+   "mobile": true,
+   "audit": {
+    "viewportWidth": 390,
+    "innerWidth": 390,
+    "scrollWidth": 390,
+    "height": 21755,
+    "viewportMeta": "width=device-width, initial-scale=1",
+    "offenders": [],
+    "brokenImages": [],
+    "tinyText": [],
+    "smallTargets": [
+     {
+      "element": "header#topo > a.marca",
+      "width": 244,
+      "height": 27,
+      "text": "BARBEARIA IMPERIAL"
+     },
+     {
+      "element": "header#topo > button.menu-btn",
+      "width": 42,
+      "height": 32,
+      "text": ""
+     },
+     {
+      "element": "div#filtros-cortes > button.chip.ativo",
+      "width": 72,
+      "height": 40,
+      "text": "Todos"
+     },
+     {
+      "element": "div#filtros-cortes > button.chip",
+      "width": 85,
+      "height": 40,
+      "text": "Clássico"
+     },
+     {
+      "element": "div#filtros-cortes > button.chip",
+      "width": 93,
+      "height": 40,
+      "text": "Moderno"
+     },
+     {
+      "element": "div#filtros-cortes > button.chip",
+      "width": 72,
+      "height": 40,
+      "text": "Barba"
+     },
+     {
+      "element": "div#filtros-cortes > button.chip",
+      "width": 80,
+      "height": 40,
+      "text": "Infantil"
+     },
+     {
+      "element": "span > a",
+      "width": 207,
+      "height": 22,
+      "text": "@seuinstagram · preencher"
+     },
+     {
+      "element": "p > a",
+      "width": 72,
+      "height": 20,
+      "text": "Instagram"
+     },
+     {
+      "element": "p > a",
+      "width": 71,
+      "height": 20,
+      "text": "WhatsApp"
+     }
+    ],
+    "title": "Barbearia Imperial · Cortes e barba com precisão"
+   },
+   "console": [],
+   "failed": [
+    {
+     "url": "http://127.0.0.1:36315/favicon.ico",
+     "status": 404,
+     "type": "Other"
+    }
+   ],
+   "screenshot": "out/check/mobile-390.png",
+   "screenshots": [
+    "out/check/mobile-390.png",
+    "out/check/mobile-390-2.png",
+    "out/check/mobile-390-3.png",
+    "out/check/mobile-390-4.png",
+    "out/check/mobile-390-5.png"
+   ],
+   "perf": {
+    "lcp": {
+     "ms": 1172,
+     "element": "a.marca",
+     "tag": "A",
+     "url": "",
+     "lazy": false
+    },
+    "cls": 0,
+    "shiftSources": [],
+    "unsized": [],
+    "unsizedCount": 0,
+    "foldLazy": [],
+    "external": {
+     "fontHosts": [],
+     "scripts": []
+    }
+   },
+   "menu": {
+    "found": true,
+    "toggle": "button.menu-btn",
+    "opened": true,
+    "links": 9,
+    "outside": [],
+    "overflow": 0,
+    "byClickOnly": false,
+    "closed": true,
+    "shot": "out/check/mobile-390-menu.png"
+   },
+   "menuShot": "out/check/mobile-390-menu.png",
+   "quality": {
+    "kind": "app",
+    "viewportWidth": 390,
+    "viewportHeight": 844,
+    "height": 21755,
+    "textChars": 6116,
+    "inputs": 6,
+    "h1": {
+     "text": "BARBEARIA\nIMPERIAL",
+     "inFold": true,
+     "fontSize": 42.9,
+     "contrast": 17.13
+    },
+    "foldCta": {
+     "text": "AGENDE SEU HORÁRIO",
+     "filled": false,
+     "bgContrast": null,
+     "textContrast": null
+    },
+    "ctaCount": 13,
+    "stickyCta": true,
+    "whatsapp": true,
+    "bigImage": 1,
+    "contentImages": 21,
+    "squareThumbs": 9,
+    "pastel": false,
+    "lowText": [],
+    "motion": {
+     "animations": 7,
+     "transitions": 29,
+     "reveal": 4,
+     "loops": 2,
+     "parallax": 0,
+     "blur": 1
+    },
+    "productBusiness": true,
+    "realImages": 22,
+    "sample": "Barbearia Imperial · Cortes e barba com precisão · Barbearia Imperial: cortes clássicos e modernos, barba, pigmentação e agendamento online. · BARBEARIA\nIMPERIAL · BARBEARIA IMPERIAL BARBEARIA MASCULINA BARBEARIA IMPERIAL Cada corte, um acabamento de honra. AGENDE SEU HORÁRIO VER SERVIÇOS E PREÇOS ↓ NOSSA HISTÓRIA TRADIÇÃO DE BARBEARIA, CUIDADO DE HOJE A Barbearia Imperial nasceu para devolver ao homem o prazer de cuidar do próprio visual. Aqui, o corte começa com uma conversa: entendemos seu rosto, seu cabelo e sua rotina antes de pegar na tesoura. Trabalhamos com técnica clássica (navalha, toalha quente e acabamento à mão) e com os cortes que estão em al",
+    "seo": {
+     "title": "Barbearia Imperial · Cortes e barba com precisão",
+     "description": "Barbearia Imperial: cortes clássicos e modernos, barba, pigmentação e agendamento online.",
+     "ogTitle": "",
+     "ogImage": "",
+     "lang": "pt-BR"
+    }
+   },
+   "review": {
+    "duplicateCtas": [],
+    "stickyLater": false,
+    "overlaps": [],
+    "busyText": [],
+    "placeholders": [],
+    "brokenAnchors": [],
+    "badLinks": [],
+    "deadCtas": [],
+    "repeatedSections": [],
+    "repeatedHeadings": []
+   },
+   "errors": [],
+   "warnings": [
+    "alvos de toque menores que 40px: header#topo > a.marca 244×27 \"BARBEARIA IMPERIAL\", header#topo > button.menu-btn 42×32, div#filtros-cortes > button.chip.ativo 72×40 \"Todos\", div#filtros-cortes > button.chip 85×40 \"Clássico\", div#filtros-cortes > button.chip 93×40 \"Moderno\", div#filtros-cortes > button.chip 72×40 \"Barba\", div#filtros-cortes > button.chip 80×40 \"Infantil\", span > a 207×22 \"@seuinstagram · preencher\", p > a 72×20 \"Instagram\", p > a 71×20 \"WhatsApp\""
+   ],
+   "noJs": {
+    "hidden": [],
+    "total": 48,
+    "gone": 0,
+    "textChars": 3529
+   },
+   "motion": {
+    "running": 0,
+    "infinite": 0,
+    "items": []
+   }
+  },
+  {
+   "name": "desktop",
+   "width": 1440,
+   "height": 900,
+   "mobile": false,
+   "audit": {
+    "viewportWidth": 1440,
+    "innerWidth": 1440,
+    "scrollWidth": 1440,
+    "height": 12178,
+    "viewportMeta": "width=device-width, initial-scale=1",
+    "offenders": [],
+    "brokenImages": [],
+    "tinyText": [],
+    "smallTargets": [],
+    "title": "Barbearia Imperial · Cortes e barba com precisão"
+   },
+   "console": [],
+   "failed": [],
+   "screenshot": "out/check/desktop-1440.png",
+   "screenshots": [
+    "out/check/desktop-1440.png"
+   ],
+   "perf": {
+    "lcp": {
+     "ms": 520,
+     "element": "a.marca",
+     "tag": "A",
+     "url": "",
+     "lazy": false
+    },
+    "cls": 0,
+    "shiftSources": [],
+    "unsized": [],
+    "unsizedCount": 0,
+    "foldLazy": [],
+    "external": {
+     "fontHosts": [],
+     "scripts": []
+    }
+   },
+   "quality": {
+    "kind": "app",
+    "viewportWidth": 1440,
+    "viewportHeight": 900,
+    "height": 12178,
+    "textChars": 6188,
+    "inputs": 6,
+    "h1": {
+     "text": "BARBEARIA\nIMPERIAL",
+     "inFold": true,
+     "fontSize": 89.6,
+     "contrast": 17.13
+    },
+    "foldCta": {
+     "text": "AGENDAR",
+     "filled": true,
+     "bgContrast": 8.38,
+     "textContrast": 8.38
+    },
+    "ctaCount": 14,
+    "stickyCta": true,
+    "whatsapp": true,
+    "bigImage": 1,
+    "contentImages": 21,
+    "squareThumbs": 9,
+    "pastel": false,
+    "lowText": [],
+    "motion": {
+     "animations": 7,
+     "transitions": 29,
+     "reveal": 4,
+     "loops": 2,
+     "parallax": 0,
+     "blur": 1
+    },
+    "productBusiness": true,
+    "realImages": 22,
+    "sample": "Barbearia Imperial · Cortes e barba com precisão · Barbearia Imperial: cortes clássicos e modernos, barba, pigmentação e agendamento online. · BARBEARIA\nIMPERIAL · BARBEARIA IMPERIAL SOBRE SERVIÇOS CORTES GALERIA EQUIPE AVALIAÇÕES DÚVIDAS CONTATO AGENDAR BARBEARIA MASCULINA BARBEARIA IMPERIAL Cada corte, um acabamento de honra. AGENDE SEU HORÁRIO VER SERVIÇOS E PREÇOS ↓ NOSSA HISTÓRIA TRADIÇÃO DE BARBEARIA, CUIDADO DE HOJE A Barbearia Imperial nasceu para devolver ao homem o prazer de cuidar do próprio visual. Aqui, o corte começa com uma conversa: entendemos seu rosto, seu cabelo e sua rotina antes de pegar na tesoura. Trabalhamos com técnica clássica (na",
+    "seo": {
+     "title": "Barbearia Imperial · Cortes e barba com precisão",
+     "description": "Barbearia Imperial: cortes clássicos e modernos, barba, pigmentação e agendamento online.",
+     "ogTitle": "",
+     "ogImage": "",
+     "lang": "pt-BR"
+    }
+   },
+   "review": {
+    "duplicateCtas": [],
+    "stickyLater": false,
+    "overlaps": [],
+    "busyText": [],
+    "placeholders": [],
+    "brokenAnchors": [],
+    "badLinks": [],
+    "deadCtas": [],
+    "repeatedSections": [],
+    "repeatedHeadings": []
+   },
+   "errors": [],
+   "warnings": []
+  }
+ ],
+ "profile": {
+  "style": "premium_animated",
+  "niche": "beauty",
+  "source": "direcao",
+  "overrides": [
+   {
+    "rule": "real_photo",
+    "why": "sem fotos reais ainda: espaços de foto marcados para a pessoa trocar"
+   }
+  ]
+ }
+}

@@ -1,0 +1,1 @@
+{"forms":{"agendamento":{"label":"Agendamento online","notify":true,"redirect":"/","fields":{"nome":{"type":"text","required":true,"max":80},"whatsapp":{"type":"phone","required":true},"servico":{"type":"text","required":true,"max":80},"barbeiro":{"type":"text","required":true,"max":80},"data":{"type":"date","required":true},"horario":{"type":"text","required":true,"max":5}}}}}
